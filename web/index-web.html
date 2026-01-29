@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bater Ponto</title>
+    <link rel="stylesheet" href="style-web.css" />
+  </head>
+  <body>
+    <div class="container-principal">
+      <div class="sidebar">
+        <div class="perfil">
+          <h2>Informações do Funcionário</h2>
+          <div class="info">
+            <p>
+              <strong>Nome:</strong>
+              <span id="nome-usuario">João da Silva</span>
+            </p>
+            <p><strong>ID:</strong> <span id="id-usuario">joao</span></p>
+            <p>
+              <strong>CPF:</strong> <span id="cpf-usuario">123.456.789-01</span>
+            </p>
+          </div>
+        </div>
+        <div class="horarios">
+          <h3>Horários de Hoje:</h3>
+          <p>
+            <strong>Entrada:</strong> <span id="entrada-horario">--:--</span>
+          </p>
+          <p><strong>Saída:</strong> <span id="saida-horario">--:--</span></p>
+        </div>
+      </div>
+
+      <div class="conteudo-ponto">
+        <h1>Sistema de Ponto</h1>
+        <p id="mensagem"></p>
+        <button id="botaoPonto">Bater Ponto</button>
+        <div id="registros">
+          <h2>Seu Último Ponto:</h2>
+          <p id="ultimoPonto"></p>
+        </div>
+      </div>
+    </div>
+    <script src="script-web.js"></script>
+  </body>
+</html>
